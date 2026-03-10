@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Dashboard"/>
+
+    <item
+        android:id="@+id/calendarFragment"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="Calendar"/>
+
+    <item
+        android:id="@+id/addTaskFragment"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="Add Task"/>
+
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="Settings"/>
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profile"/>
+
+</menu>
